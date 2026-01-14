@@ -1,0 +1,88 @@
+REPORTE DE CALIDAD DE DATOS
+Delitos Sexuales Colombia 2025
+==================================================
+
+1. DIMENSIONES DEL DATASET
+Filas: 31454
+Columnas: 12
+
+2. COMPLETITUD (VALORES NULOS)
+armas_medios: 0 nulos (0.0%)
+departamento: 0 nulos (0.0%)
+municipio: 1 nulos (0.0%)
+fecha_hecho: 0 nulos (0.0%)
+genero: 666 nulos (2.12%)
+agrupa_edad_persona: 192 nulos (0.61%)
+codigo_dane: 0 nulos (0.0%)
+delitos: 0 nulos (0.0%)
+cantidad: 0 nulos (0.0%)
+mes: 0 nulos (0.0%)
+anio: 0 nulos (0.0%)
+mes_anio: 0 nulos (0.0%)
+
+3. DUPLICADOS
+Filas duplicadas totales: 5964
+
+4. CONSISTENCIA BÁSICA
+armas_medios: 8 valores únicos
+departamento: 32 valores únicos
+municipio: 955 valores únicos
+fecha_hecho: 334 valores únicos
+genero: 2 valores únicos
+agrupa_edad_persona: 3 valores únicos
+delitos: 21 valores únicos
+mes_anio: 11 valores únicos
+
+5. VALIDEZ NUMÉRICA
+
+Columna: codigo_dane
+count    3.145400e+04
+mean     3.118745e+07
+std      2.731564e+07
+min      5.001000e+06
+25%      1.100100e+07
+50%      1.558000e+07
+75%      5.400100e+07
+max      9.977300e+07
+Name: codigo_dane, dtype: float64
+
+Columna: cantidad
+count    31454.0
+mean         1.0
+std          0.0
+min          1.0
+25%          1.0
+50%          1.0
+75%          1.0
+max          1.0
+Name: cantidad, dtype: float64
+
+Columna: mes
+count    31454.000000
+mean         5.977555
+std          3.015123
+min          1.000000
+25%          3.000000
+50%          6.000000
+75%          9.000000
+max         11.000000
+Name: mes, dtype: float64
+
+Columna: anio
+count    31454.0
+mean      2025.0
+std          0.0
+min       2025.0
+25%       2025.0
+50%       2025.0
+75%       2025.0
+max       2025.0
+Name: anio, dtype: float64
+
+6. VALIDACIONES TEMPORALES
+Fechas inválidas (NaT): 0
+Años detectados: [np.int64(2025)]
+Registros con mes inválido: 0
+Inconsistencias mes / año / mes_anio: 0
+
+FIN DEL REPORTE
