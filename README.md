@@ -102,7 +102,7 @@ Se desarrolló un EDA en Jupyter Notebook que incluye:
 
 ## Autor
 
-Juan José Cardeño Valencia
-Proyecto desarrollado con fines académicos y de aprendizaje en análisis de datos.
+- Juan José Cardeño Valencia
+- Proyecto desarrollado con fines académicos y de aprendizaje en análisis de datos.
 
 
